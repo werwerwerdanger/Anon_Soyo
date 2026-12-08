@@ -1,0 +1,4 @@
+*.node binary
+*.dll binary
+*.exe binary
+*.db binary
